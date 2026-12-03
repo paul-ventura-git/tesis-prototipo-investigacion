@@ -1,0 +1,12 @@
+{
+  "name": "kafka-nodejs-project",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start:infrastructure": "concurrently -k -n EP,ED,EA,C1,C2,C3,C4,C5 \"npm --prefix event-processor start\" \"npm --prefix event-dispatcher start\" \"npm --prefix event-aggregator start\" \"npm --prefix consumer-1 start\" \"npm --prefix consumer-2 start\" \"npm --prefix consumer-3 start\" \"npm --prefix consumer-4 start\" \"npm --prefix consumer-5 start\"",
+    "start:producers": "concurrently -k -n P1,P2,P3,P4,P5 \"npm --prefix producer-1 start\" \"npm --prefix producer-2 start\" \"npm --prefix producer-3 start\" \"npm --prefix producer-4 start\" \"npm --prefix producer-5 start\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0"
+  }
+}

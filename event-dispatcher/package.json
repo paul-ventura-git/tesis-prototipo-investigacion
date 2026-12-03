@@ -1,0 +1,13 @@
+{
+  "name": "event-dispatcher",
+  "version": "1.0.0",
+  "description": "Kafka event dispatcher microservice using Node.js and KafkaJS",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "kafkajs": "^2.2.4"
+  }
+}
